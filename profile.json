@@ -1,0 +1,38 @@
+{
+ "login": "raidingrain6",
+ "name": "Ali",
+ "lines": [
+  "I break stuff and tell Claude to fix it.",
+  "Claude breaks stuff and tells me to fix it.",
+  "I chase robotics. Robotics is faster."
+ ],
+ "boot": [
+  [
+   "rain",
+   "falling"
+  ],
+  [
+   "cat",
+   "supervising"
+  ],
+  [
+   "cybersecurity",
+   "poking at things"
+  ],
+  [
+   "claude",
+   "fixing what I broke"
+  ],
+  [
+   "robotics",
+   "got away again"
+  ]
+ ],
+ "card": [
+  [
+   "into",
+   "Cybersecurity",
+   "robotics on the side"
+  ]
+ ]
+}

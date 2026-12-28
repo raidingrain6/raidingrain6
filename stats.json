@@ -1,0 +1,15 @@
+{
+ "projects": 10,
+ "contributions": 154,
+ "languages": {
+  "Java": 138856,
+  "TypeScript": 785937,
+  "CSS": 49889,
+  "HTML": 166779,
+  "Python": 25544,
+  "JavaScript": 22838,
+  "Shell": 1712,
+  "NSIS": 4134,
+  "Solidity": 6104
+ }
+}
