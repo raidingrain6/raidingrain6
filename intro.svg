@@ -3013,22 +3013,22 @@
 <text x="575 585 595 605 615 625 635 645 655 665 675 685 695 705 715 725 735 745 755 765" y="226" fill="#7488a3" font-size="16.5" style="animation:on 0.01s linear 15.3s 1 both">robotics on the side</text>
 <text x="345 355 365 375" y="267" fill="#6fb3ff" font-size="16.5" style="animation:on 0.01s linear 15.44s 1 both">code</text>
 <g style="animation:grow 0.7s ease-out 15.44s 1 both;transform-origin:425px 0">
-<rect x="425.0" y="255" width="248.8" height="13" fill="#6fb3ff"/>
-<rect x="676.8" y="255" width="50.4" height="13" fill="#ff8a5c"/>
-<rect x="730.2" y="255" width="41.5" height="13" fill="#ffd34d"/>
-<rect x="774.7" y="255" width="13.0" height="13" fill="#b79cff"/>
-<rect x="790.7" y="255" width="16.3" height="13" fill="#44597a"/>
+<rect x="425.0" y="255" width="238.0" height="13" fill="#6fb3ff"/>
+<rect x="666.0" y="255" width="48.1" height="13" fill="#ff8a5c"/>
+<rect x="717.2" y="255" width="43.6" height="13" fill="#44597a"/>
+<rect x="763.8" y="255" width="12.0" height="13" fill="#ffd34d"/>
+<rect x="778.8" y="255" width="28.2" height="13" fill="#44597a"/>
 </g>
 <rect x="425" y="283" width="10" height="10" fill="#6fb3ff" style="animation:on 0.01s linear 15.74s 1 both"/>
-<text x="443 453 463 473 483 493 503 513 523 533 543 553 563 573" y="293" fill="#dbe7f5" font-size="16.5" style="animation:on 0.01s linear 15.74s 1 both">TypeScript 65%</text>
+<text x="443 453 463 473 483 493 503 513 523 533 543 553 563 573" y="293" fill="#dbe7f5" font-size="16.5" style="animation:on 0.01s linear 15.74s 1 both">TypeScript 63%</text>
 <rect x="620" y="283" width="10" height="10" fill="#ff8a5c" style="animation:on 0.01s linear 15.74s 1 both"/>
-<text x="638 648 658 668 678 688 698 708" y="293" fill="#dbe7f5" font-size="16.5" style="animation:on 0.01s linear 15.74s 1 both">HTML 14%</text>
-<rect x="425" y="307" width="10" height="10" fill="#ffd34d" style="animation:on 0.01s linear 15.74s 1 both"/>
-<text x="443 453 463 473 483 493 503 513" y="317" fill="#dbe7f5" font-size="16.5" style="animation:on 0.01s linear 15.74s 1 both">Java 12%</text>
-<rect x="620" y="307" width="10" height="10" fill="#b79cff" style="animation:on 0.01s linear 15.74s 1 both"/>
-<text x="638 648 658 668 678 688" y="317" fill="#dbe7f5" font-size="16.5" style="animation:on 0.01s linear 15.74s 1 both">CSS 4%</text>
+<text x="638 648 658 668 678 688 698 708" y="293" fill="#dbe7f5" font-size="16.5" style="animation:on 0.01s linear 15.74s 1 both">HTML 13%</text>
+<rect x="425" y="307" width="10" height="10" fill="#44597a" style="animation:on 0.01s linear 15.74s 1 both"/>
+<text x="443 453 463 473 483 493" y="317" fill="#dbe7f5" font-size="16.5" style="animation:on 0.01s linear 15.74s 1 both">C# 12%</text>
+<rect x="620" y="307" width="10" height="10" fill="#ffd34d" style="animation:on 0.01s linear 15.74s 1 both"/>
+<text x="638 648 658 668 678 688 698" y="317" fill="#dbe7f5" font-size="16.5" style="animation:on 0.01s linear 15.74s 1 both">Java 4%</text>
 <text x="345 355 365 375 385" y="355" fill="#6fb3ff" font-size="16.5" style="animation:on 0.01s linear 15.94s 1 both">stats</text>
-<text x="425 435 445" y="355" fill="#dbe7f5" font-size="16.5" font-weight="700" style="animation:on 0.01s linear 15.94s 1 both">155</text>
+<text x="425 435 445" y="355" fill="#dbe7f5" font-size="16.5" font-weight="700" style="animation:on 0.01s linear 15.94s 1 both">171</text>
 <text x="465 475 485 495 505 515 525 535 545 555 565 575 585 595 605 615 625 635 645 655 665 675 685 695 705 715 725 735 745 755" y="355" fill="#7488a3" font-size="16.5" style="animation:on 0.01s linear 15.94s 1 both">contributions in the last year</text>
 <text x="425 435" y="380" fill="#dbe7f5" font-size="16.5" font-weight="700" style="animation:on 0.01s linear 16.04s 1 both">10</text>
 <text x="455 465 475 485 495 505 515 525 535 545 555 565" y="380" fill="#7488a3" font-size="16.5" style="animation:on 0.01s linear 16.04s 1 both">public repos</text>
